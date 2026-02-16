@@ -1,0 +1,52 @@
+{
+  "agent_name": "Tweet Fetcher Agent",
+  "agent_id": "6992eae128421d62266386c9",
+  "description": "Processes user search queries, fetches recent tweets from Twitter using search syntax, retrieves tweet details and user profiles, and formats results for display in the feed interface",
+  "agent_type": "json",
+  "accessor": "result",
+  "auto_generated": true,
+  "response_schema": {
+    "request_type": "string",
+    "query": "string",
+    "results": [
+      {
+        "tweet_id": "string",
+        "text": "string",
+        "author_name": "string",
+        "author_username": "string",
+        "author_avatar_url": "string",
+        "created_at": "string",
+        "retweet_count": "number",
+        "like_count": "number",
+        "reply_count": "number",
+        "quote_count": "number"
+      }
+    ],
+    "tweet_detail": "string",
+    "user_profile": "string",
+    "total_results": "number",
+    "error_message": "string"
+  },
+  "example_response": {
+    "request_type": "Type of request: search, tweet_detail, or user_profile",
+    "query": "The original search query or lookup parameter",
+    "results": [
+      {
+        "tweet_id": "Tweet ID",
+        "text": "Tweet text content",
+        "author_name": "Author display name",
+        "author_username": "Author @handle",
+        "author_avatar_url": "Author profile image URL",
+        "created_at": "Tweet creation timestamp",
+        "retweet_count": 0,
+        "like_count": 0,
+        "reply_count": 0,
+        "quote_count": 0
+      }
+    ],
+    "tweet_detail": "sample",
+    "user_profile": "sample",
+    "total_results": 0,
+    "error_message": "sample"
+  }
+}
